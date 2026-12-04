@@ -170,6 +170,18 @@ const detailedProjectContent = {
     }
 };
 document.addEventListener("DOMContentLoaded", () => {
+    const isImageInteractionTarget = (target) => target instanceof Element && Boolean(target.closest("img, .art-photo"));
+    document.querySelectorAll("img").forEach((image) => {
+        image.draggable = false;
+    });
+    document.addEventListener("contextmenu", (event) => {
+        if (isImageInteractionTarget(event.target))
+            event.preventDefault();
+    });
+    document.addEventListener("dragstart", (event) => {
+        if (isImageInteractionTarget(event.target))
+            event.preventDefault();
+    });
     const languageSelect = document.getElementById("languageSelect");
     let currentLocale = "id";
     try {

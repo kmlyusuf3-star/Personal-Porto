@@ -196,6 +196,19 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
+    const isImageInteractionTarget = (target: EventTarget | null): boolean =>
+        target instanceof Element && Boolean(target.closest("img, .art-photo"));
+
+    document.querySelectorAll<HTMLImageElement>("img").forEach((image) => {
+        image.draggable = false;
+    });
+    document.addEventListener("contextmenu", (event: MouseEvent) => {
+        if (isImageInteractionTarget(event.target)) event.preventDefault();
+    });
+    document.addEventListener("dragstart", (event: DragEvent) => {
+        if (isImageInteractionTarget(event.target)) event.preventDefault();
+    });
+
     const languageSelect = document.getElementById("languageSelect") as HTMLSelectElement | null;
     let currentLocale: PortfolioLocale = "id";
     try {
