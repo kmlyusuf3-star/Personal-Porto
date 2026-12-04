@@ -424,7 +424,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const email = document.getElementById("senderEmail").value.trim();
         const message = document.getElementById("senderMessage").value.trim();
         const text = getCopy("waGreeting") + " " + name + " (" + email + ").\n\n" + message;
-        const whatsappUrl = "https://wa.me/6287759673821?text=" + encodeURIComponent(text);
+        const whatsappUrl = "https://wa.me/6287753673821?text=" + encodeURIComponent(text);
         window.open(whatsappUrl, "_blank", "noopener,noreferrer");
         contactForm.reset();
     });

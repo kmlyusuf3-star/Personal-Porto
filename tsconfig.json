@@ -2,6 +2,7 @@
   "compilerOptions": {
     "target": "ES2015",          /* Menggunakan standar JavaScript modern yang dimengerti semua browser */
     "module": "ES2015",          /* Menghentikan penggunaan 'exports' ala Node.js */
+    "lib": ["ES2018", "DOM"],
     "strict": true,              /* Tetap menjaga aturan ketat TypeScript */
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true
