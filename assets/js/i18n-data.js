@@ -345,6 +345,116 @@ window.portfolioI18n = (() => {
         customAlgorithm: "Алгоритм цвета, разработанный для проекта"
     };
 
+    const addedProjectCopy = {
+        id: {
+            skillMobileTitle: "Mobile", skillMobileCopy: "Teknologi untuk membangun aplikasi Android.",
+            typeKopiria: "Kasir Kafe", typeWaArchive: "Aplikasi Android", typeInvitation: "Undangan Digital", typeBotems: "Website Bengkel",
+            kopiriaArtCaption: "DASHBOARD KASIR KOPIRIA", waArtIndex: "08 — APLIKASI ANDROID",
+            waArtCaption: "ARSIP PRIBADI · TERSIMPAN DI PERANGKAT", invitationArtCaption: "UNDANGAN PERNIKAHAN · MIA & FARID",
+            botemsArtCaption: "BOTEMS MOTOR · BERANDA",
+            cardKopiria: "POS kafe untuk mengelola pesanan, pembayaran tunai dan QRIS, transaksi, laporan, serta pengaturan operasional.",
+            cardWaArchive: "Mengarsipkan teks pesan WhatsApp yang tampil di notifikasi agar dapat dibaca kembali di perangkat.",
+            cardInvitation: "Undangan pernikahan responsif dengan nama tamu personal, detail acara, galeri, RSVP, dan ucapan.",
+            cardBotems: "Website bengkel motor dengan katalog servis, kalkulator upgrade, pelacakan work order, dan booking.",
+            categoryKopiria: "Kasir kafe · Aplikasi web", categoryWaArchive: "Produktivitas · Aplikasi Android",
+            categoryInvitation: "Undangan digital · Aplikasi web", categoryBotems: "Layanan bengkel · Aplikasi web",
+            kopiriaImageAlt: "Tangkapan layar dashboard kasir Kopiria.",
+            invitationImageAlt: "Tangkapan layar halaman pembuka undangan digital Mia dan Farid.",
+            botemsImageAlt: "Tangkapan layar halaman utama website Botems Motor."
+        },
+        "en-US": {
+            skillMobileTitle: "Mobile", skillMobileCopy: "Technologies for building Android applications.",
+            typeKopiria: "Cafe POS", typeWaArchive: "Android application", typeInvitation: "Wedding web app", typeBotems: "Motorcycle workshop website",
+            kopiriaArtCaption: "KOPIRIA POS DASHBOARD", waArtIndex: "08 — ANDROID APP",
+            waArtCaption: "PRIVATE · STORED ON DEVICE", invitationArtCaption: "WEDDING INVITATION · MIA & FARID",
+            botemsArtCaption: "BOTEMS MOTOR · HOMEPAGE",
+            cardKopiria: "A cafe POS for managing orders, cash and QRIS payments, transactions, reports, and operational settings.",
+            cardWaArchive: "Archives WhatsApp message text shown in notifications so it can be read again on the device.",
+            cardInvitation: "A responsive wedding invitation with personalized guest names, event details, a gallery, RSVP, and guestbook.",
+            cardBotems: "A motorcycle workshop website with a service catalog, upgrade calculator, work order tracking, and bookings.",
+            categoryKopiria: "Cafe POS · Web application", categoryWaArchive: "Productivity · Android application",
+            categoryInvitation: "Digital invitation · Web application", categoryBotems: "Workshop services · Web application",
+            kopiriaImageAlt: "Kopiria cashier dashboard screenshot.",
+            invitationImageAlt: "Screenshot of Mia and Farid's digital wedding invitation cover.",
+            botemsImageAlt: "Screenshot of the Botems Motor website homepage."
+        },
+        "en-GB": {
+            cardInvitation: "A responsive wedding invitation with personalised guest names, event details, a gallery, RSVP, and guestbook.",
+            cardBotems: "A motorcycle workshop website with a service catalogue, upgrade calculator, work order tracking, and bookings."
+        },
+        de: {
+            skillMobileTitle: "Mobile", skillMobileCopy: "Technologien für die Entwicklung von Android-Apps.",
+            typeKopiria: "Kassen-App für Cafés", typeWaArchive: "Android-App", typeInvitation: "Digitale Hochzeitseinladung", typeBotems: "Motorradwerkstatt-Website",
+            kopiriaArtCaption: "KOPIRIA-KASSENÜBERSICHT", waArtIndex: "08 — ANDROID-APP",
+            waArtCaption: "PRIVAT · LOKAL AUF DEM GERÄT", invitationArtCaption: "HOCHZEITSEINLADUNG · MIA & FARID",
+            botemsArtCaption: "BOTEMS MOTOR · STARTSEITE",
+            cardKopiria: "Eine Café-Kassenlösung für Bestellungen, Bar- und QRIS-Zahlungen, Transaktionen, Berichte und Betriebseinstellungen.",
+            cardWaArchive: "Archiviert WhatsApp-Nachrichtentexte aus Benachrichtigungen, damit sie später auf dem Gerät gelesen werden können.",
+            cardInvitation: "Eine responsive Hochzeitseinladung mit personalisierten Gästenamen, Veranstaltungsdetails, Galerie, RSVP und Gästebuch.",
+            cardBotems: "Eine Motorradwerkstatt-Website mit Servicekatalog, Upgrade-Rechner, Auftragsverfolgung und Terminbuchung.",
+            categoryKopiria: "Café-Kassensystem · Webanwendung", categoryWaArchive: "Produktivität · Android-App",
+            categoryInvitation: "Digitale Einladung · Webanwendung", categoryBotems: "Werkstattservice · Webanwendung",
+            kopiriaImageAlt: "Screenshot des Kopiria-Kassendashboards.",
+            invitationImageAlt: "Screenshot der digitalen Hochzeitseinladung von Mia und Farid.",
+            botemsImageAlt: "Screenshot der Botems-Motor-Startseite."
+        },
+        "zh-CN": {
+            skillMobileTitle: "移动开发", skillMobileCopy: "用于构建 Android 应用的技术。",
+            typeKopiria: "咖啡馆收银系统", typeWaArchive: "Android 应用", typeInvitation: "婚礼邀请网页", typeBotems: "摩托车维修网站",
+            kopiriaArtCaption: "KOPIRIA 收银仪表盘", waArtIndex: "08 — ANDROID 应用",
+            waArtCaption: "私密保存 · 仅存于设备", invitationArtCaption: "婚礼邀请 · MIA 与 FARID",
+            botemsArtCaption: "BOTEMS MOTOR · 首页",
+            cardKopiria: "咖啡馆收银系统，可管理订单、现金与 QRIS 付款、交易记录、报表和运营设置。",
+            cardWaArchive: "归档 WhatsApp 通知中显示的消息文本，方便之后在设备上查看。",
+            cardInvitation: "响应式婚礼邀请网页，包含个性化宾客姓名、活动信息、相册、RSVP 和留言簿。",
+            cardBotems: "摩托车维修网站，提供服务目录、升级费用计算、维修工单追踪和预约功能。",
+            categoryKopiria: "咖啡馆收银 · 网页应用", categoryWaArchive: "效率工具 · Android 应用",
+            categoryInvitation: "数字请柬 · 网页应用", categoryBotems: "维修服务 · 网页应用",
+            kopiriaImageAlt: "Kopiria 收银仪表盘截图。",
+            invitationImageAlt: "Mia 与 Farid 的数字婚礼邀请页面截图。",
+            botemsImageAlt: "Botems Motor 网站首页截图。"
+        },
+        ja: {
+            skillMobileTitle: "モバイル", skillMobileCopy: "Androidアプリの開発に使う技術。",
+            typeKopiria: "カフェPOS", typeWaArchive: "Androidアプリ", typeInvitation: "ウェディング招待状", typeBotems: "バイク整備工場サイト",
+            kopiriaArtCaption: "KOPIRIA POS ダッシュボード", waArtIndex: "08 — ANDROIDアプリ",
+            waArtCaption: "プライベート · 端末内に保存", invitationArtCaption: "ウェディング招待状 · MIA & FARID",
+            botemsArtCaption: "BOTEMS MOTOR · ホーム",
+            cardKopiria: "注文、現金・QRIS決済、取引、レポート、店舗設定を管理するカフェ向けPOSです。",
+            cardWaArchive: "WhatsAppの通知に表示されたメッセージ本文を保存し、端末で後から確認できます。",
+            cardInvitation: "ゲスト名の個別表示、イベント情報、ギャラリー、RSVP、ゲストブックを備えたレスポンシブな招待状です。",
+            cardBotems: "サービス一覧、アップグレード料金計算、作業注文の追跡、予約機能を備えたバイク整備工場のサイトです。",
+            categoryKopiria: "カフェPOS · Webアプリ", categoryWaArchive: "生産性 · Androidアプリ",
+            categoryInvitation: "デジタル招待状 · Webアプリ", categoryBotems: "整備サービス · Webアプリ",
+            kopiriaImageAlt: "Kopiriaのレジダッシュボードのスクリーンショット。",
+            invitationImageAlt: "MiaとFaridのデジタルウェディング招待状のスクリーンショット。",
+            botemsImageAlt: "Botems Motorのウェブサイトトップページのスクリーンショット。"
+        },
+        ru: {
+            skillMobileTitle: "Мобильная разработка", skillMobileCopy: "Технологии для создания приложений Android.",
+            typeKopiria: "Касса для кафе", typeWaArchive: "Приложение Android", typeInvitation: "Свадебное приглашение", typeBotems: "Сайт мотосервиса",
+            kopiriaArtCaption: "ПАНЕЛЬ КАССЫ KOPIRIA", waArtIndex: "08 — ПРИЛОЖЕНИЕ ANDROID",
+            waArtCaption: "ЛИЧНЫЙ АРХИВ · ХРАНИТСЯ НА УСТРОЙСТВЕ", invitationArtCaption: "СВАДЕБНОЕ ПРИГЛАШЕНИЕ · MIA И FARID",
+            botemsArtCaption: "BOTEMS MOTOR · ГЛАВНАЯ СТРАНИЦА",
+            cardKopiria: "Кассовая система для кафе с заказами, оплатой наличными и QRIS, транзакциями, отчётами и настройками работы.",
+            cardWaArchive: "Сохраняет текст сообщений WhatsApp из уведомлений, чтобы его можно было прочитать позже на устройстве.",
+            cardInvitation: "Адаптивное свадебное приглашение с именем гостя, информацией о событии, галереей, RSVP и гостевой книгой.",
+            cardBotems: "Сайт мотосервиса с каталогом услуг, калькулятором улучшений, отслеживанием заказ-нарядов и записью.",
+            categoryKopiria: "Касса кафе · Веб-приложение", categoryWaArchive: "Продуктивность · Приложение Android",
+            categoryInvitation: "Цифровое приглашение · Веб-приложение", categoryBotems: "Услуги мастерской · Веб-приложение",
+            kopiriaImageAlt: "Снимок панели кассы Kopiria.",
+            invitationImageAlt: "Снимок цифрового свадебного приглашения Mia и Farid.",
+            botemsImageAlt: "Снимок главной страницы сайта Botems Motor."
+        }
+    };
+    Object.assign(id, addedProjectCopy.id);
+    Object.assign(enUS, addedProjectCopy["en-US"]);
+    Object.assign(enGB, addedProjectCopy["en-US"], addedProjectCopy["en-GB"]);
+    Object.assign(de, addedProjectCopy.de);
+    Object.assign(zhCN, addedProjectCopy["zh-CN"]);
+    Object.assign(ja, addedProjectCopy.ja);
+    Object.assign(ru, addedProjectCopy.ru);
+
     const projectDetails = {
         "en-US": {
             serasi: {
@@ -477,6 +587,177 @@ window.portfolioI18n = (() => {
             }
         }
     };
+    const addedProjectDetails = {
+        "en-US": {
+            kopiria: {
+                category: "Cafe POS · Web application",
+                description: "Kopiria is a cafe POS for managing orders, cash and QRIS payments, transactions, reports, and operational settings.",
+                paragraphs: [
+                    "Kopiria POS supports cafe operations with a sales dashboard, active order list, menu management, and transaction history.",
+                    "Cashiers can create orders paid in cash or by QRIS through Midtrans Snap. Transaction history includes search, status and date filters, order details, and receipt reprints. Reports cover daily, weekly, monthly, and custom date ranges."
+                ],
+                features: ["Sales dashboard and active order tracking.", "Cash and QRIS payments through Midtrans Snap.", "Searchable transaction history, order details, and receipt reprints.", "Sales reports and settings for printers, tax, service charges, payments, and cafe identity."],
+                galleryCaptions: ["Kopiria cashier dashboard"],
+                galleryAlts: ["Kopiria dashboard with sales totals and active orders."]
+            },
+            waArchive: {
+                category: "Productivity · Android application",
+                description: "An Android app that archives WhatsApp message text received through notifications for later on-device reading.",
+                paragraphs: [
+                    "WA Notification Archive saves message text that Android receives in supported WhatsApp and WhatsApp Business notifications. It can keep a local copy after the notification is dismissed.",
+                    "Archives stay on the device in a Room database and are encrypted with AES-GCM using Android Keystore. The app does not request internet access; messages that never appear in notifications cannot be recovered."
+                ],
+                features: ["Save supported WhatsApp notification text.", "Search and filter the archive by source and time.", "Encrypt local data with Android Keystore and AES-GCM.", "Import or export archive data as JSON without sending it to a server."],
+                galleryCaptions: [], galleryAlts: []
+            },
+            digitalInvitation: {
+                category: "Digital invitation · Web application",
+                description: "A responsive wedding invitation with personalised guest links, event details, a photo gallery, RSVP, and guestbook.",
+                paragraphs: [
+                    "The invitation opens with the guest's name from a personal link and presents event times, location, map, calendar, and photo gallery.",
+                    "Guests can view music and video, submit an RSVP, and leave a message. Supabase stores responses and guestbook entries, while project configuration makes the template adaptable to other events."
+                ],
+                features: ["Personalised invitation links for each guest.", "Event schedule, map, and calendar links.", "Photo gallery, music, and video.", "RSVP and guestbook backed by Supabase."],
+                galleryCaptions: ["Wedding invitation cover"],
+                galleryAlts: ["Cover page of Mia and Farid's digital wedding invitation."]
+            },
+            botemsMotor: {
+                category: "Workshop services · Web application",
+                description: "A motorcycle workshop website with a service catalogue, upgrade estimator, work order tracking, and service booking.",
+                paragraphs: [
+                    "Botems Motor brings together workshop services, motorcycle upgrade packages, a work order tracker, a portfolio, and a booking form that issues an e-ticket code.",
+                    "The React website connects to a REST API that stores bookings and work orders in PostgreSQL. Staff can use a ticket code to find a booking and manage its work order."
+                ],
+                features: ["Workshop service and upgrade package catalogue.", "Upgrade cost estimator.", "Work order status lookup by service code.", "Service booking with an e-ticket and PostgreSQL-backed REST API."],
+                galleryCaptions: ["Botems Motor homepage"],
+                galleryAlts: ["Homepage for Botems Motor workshop services."]
+            }
+        },
+        de: {
+            kopiria: {
+                category: "Café-Kassensystem · Webanwendung",
+                description: "Kopiria ist ein Kassensystem für Cafés zur Verwaltung von Bestellungen, Bar- und QRIS-Zahlungen, Transaktionen, Berichten und Betriebseinstellungen.",
+                paragraphs: ["Kopiria POS unterstützt den Cafébetrieb mit Verkaufsübersicht, aktiven Bestellungen, Menüverwaltung und Transaktionsverlauf.", "Kassenkräfte können Bestellungen mit Barzahlung oder QRIS über Midtrans Snap anlegen. Der Verlauf bietet Suche, Status- und Datumsfilter, Bestelldetails und Belegdruck. Berichte lassen sich für Tage, Wochen, Monate und eigene Zeiträume erstellen."],
+                features: ["Verkaufsübersicht und aktive Bestellungen.", "Bar- und QRIS-Zahlungen über Midtrans Snap.", "Durchsuchbarer Transaktionsverlauf, Bestelldetails und Belegdruck.", "Verkaufsberichte sowie Einstellungen für Drucker, Steuern, Servicegebühren, Zahlungen und Caféprofil."],
+                galleryCaptions: ["Kopiria-Kassenübersicht"], galleryAlts: ["Kopiria-Dashboard mit Umsatzübersicht und aktiven Bestellungen."]
+            },
+            waArchive: {
+                category: "Produktivität · Android-App",
+                description: "Eine Android-App, die WhatsApp-Nachrichtentexte aus Benachrichtigungen für das spätere Lesen auf dem Gerät archiviert.",
+                paragraphs: ["WA Notification Archive speichert Nachrichtentexte aus unterstützten WhatsApp- und WhatsApp-Business-Benachrichtigungen. Eine lokale Kopie bleibt auch nach dem Entfernen der Benachrichtigung erhalten.", "Das Archiv liegt in einer Room-Datenbank auf dem Gerät und wird mit AES-GCM sowie Android Keystore verschlüsselt. Die App benötigt keinen Internetzugriff; Nachrichten, die nie als Benachrichtigung erschienen sind, lassen sich nicht wiederherstellen."],
+                features: ["Unterstützte WhatsApp-Benachrichtigungen archivieren.", "Archiv nach Quelle und Zeitpunkt durchsuchen und filtern.", "Lokale Daten mit Android Keystore und AES-GCM verschlüsseln.", "Archive als JSON importieren oder exportieren, ohne Daten an einen Server zu senden."],
+                galleryCaptions: [], galleryAlts: []
+            },
+            digitalInvitation: {
+                category: "Digitale Einladung · Webanwendung",
+                description: "Eine responsive Hochzeitseinladung mit personalisierten Gästelinks, Veranstaltungsdetails, Galerie, RSVP und Gästebuch.",
+                paragraphs: ["Der persönliche Einladungslink zeigt den Namen des Gastes sowie Zeit, Ort, Karte, Kalender und Fotogalerie der Veranstaltung.", "Gäste können Musik und Video ansehen, zu- oder absagen und eine Nachricht hinterlassen. Supabase speichert Antworten und Gästebucheinträge; die Konfiguration lässt sich für andere Veranstaltungen anpassen."],
+                features: ["Personalisierte Einladungslinks für Gäste.", "Zeitplan, Karte und Kalendereintrag.", "Fotogalerie, Musik und Video.", "RSVP und Gästebuch mit Supabase."],
+                galleryCaptions: ["Titelbild der Hochzeitseinladung"], galleryAlts: ["Titelseite der digitalen Hochzeitseinladung von Mia und Farid."]
+            },
+            botemsMotor: {
+                category: "Werkstattservice · Webanwendung",
+                description: "Eine Motorradwerkstatt-Website mit Servicekatalog, Upgrade-Kalkulator, Auftragsverfolgung und Terminbuchung.",
+                paragraphs: ["Botems Motor bündelt Werkstattservices, Upgrade-Pakete, Auftragsverfolgung, ein Portfolio und ein Buchungsformular mit E-Ticket-Code.", "Die React-Website nutzt eine REST-API, die Buchungen und Aufträge in PostgreSQL speichert. Mitarbeitende können Buchungen per Ticketcode finden und Auftragsdaten verwalten."],
+                features: ["Katalog für Werkstattservices und Upgrade-Pakete.", "Kostenschätzung für Upgrades.", "Auftragsstatus per Servicecode prüfen.", "Terminbuchung mit E-Ticket und PostgreSQL-REST-API."],
+                galleryCaptions: ["Botems-Motor-Startseite"], galleryAlts: ["Startseite der Botems-Motor-Werkstatt."]
+            }
+        },
+        "zh-CN": {
+            kopiria: {
+                category: "咖啡馆收银 · 网页应用",
+                description: "Kopiria 是一款咖啡馆收银系统，可管理订单、现金与 QRIS 付款、交易、报表和运营设置。",
+                paragraphs: ["Kopiria POS 通过销售仪表盘、进行中的订单、菜单管理和交易记录支持咖啡馆日常运营。", "收银员可创建现金或通过 Midtrans Snap QRIS 支付的订单。交易记录支持搜索、状态与日期筛选、订单详情和收据重印，并可按日、周、月或自定义日期范围生成报表。"],
+                features: ["销售仪表盘与进行中的订单。", "支持现金和 Midtrans Snap QRIS 付款。", "可搜索的交易记录、订单详情和收据重印。", "销售报表以及打印机、税费、服务费、付款和咖啡馆资料设置。"],
+                galleryCaptions: ["Kopiria 收银仪表盘"], galleryAlts: ["显示销售汇总和进行中订单的 Kopiria 仪表盘。"]
+            },
+            waArchive: {
+                category: "效率工具 · Android 应用",
+                description: "一款归档 WhatsApp 通知中收到的消息文本、供用户之后在设备上查看的 Android 应用。",
+                paragraphs: ["WA Notification Archive 保存 Android 从受支持的 WhatsApp 和 WhatsApp Business 通知中收到的消息文本，即使通知被清除也可保留本地副本。", "归档保存在设备的 Room 数据库中，并使用 Android Keystore 与 AES-GCM 加密。应用不请求互联网权限；从未显示在通知中的消息无法恢复。"],
+                features: ["保存受支持的 WhatsApp 通知文本。", "按来源和时间搜索、筛选归档。", "使用 Android Keystore 和 AES-GCM 加密本地数据。", "以 JSON 导入或导出归档，不向服务器发送数据。"],
+                galleryCaptions: [], galleryAlts: []
+            },
+            digitalInvitation: {
+                category: "数字请柬 · 网页应用",
+                description: "响应式婚礼邀请网页，包含个性化宾客链接、活动信息、照片集、RSVP 和留言簿。",
+                paragraphs: ["宾客通过专属链接打开邀请页面，查看个性化称呼、活动时间地点、地图、日历和照片集。", "页面还支持音乐、视频、RSVP 和留言。Supabase 保存回复和留言；通过项目配置可以将模板调整为其他活动。"],
+                features: ["为每位宾客生成个性化邀请链接。", "活动日程、地图和日历入口。", "照片集、音乐和视频。", "由 Supabase 支持的 RSVP 与留言簿。"],
+                galleryCaptions: ["婚礼邀请封面"], galleryAlts: ["Mia 和 Farid 的数字婚礼邀请封面页面。"]
+            },
+            botemsMotor: {
+                category: "维修服务 · 网页应用",
+                description: "摩托车维修网站，提供服务目录、升级费用估算、维修工单追踪和预约功能。",
+                paragraphs: ["Botems Motor 汇集维修服务、升级套餐、工单追踪、作品展示，以及可生成电子票号的预约表单。", "React 网站连接到 REST API，并将预约和维修工单保存在 PostgreSQL 中。工作人员可用票号查找预约并管理工单信息。"],
+                features: ["维修服务与升级套餐目录。", "升级费用估算器。", "通过服务代码查询工单状态。", "带电子票号的预约功能及 PostgreSQL REST API。"],
+                galleryCaptions: ["Botems Motor 首页"], galleryAlts: ["Botems Motor 维修服务网站首页。"]
+            }
+        },
+        ja: {
+            kopiria: {
+                category: "カフェPOS · Webアプリ",
+                description: "Kopiriaは注文、現金・QRIS決済、取引、レポート、店舗設定を管理するカフェ向けPOSです。",
+                paragraphs: ["Kopiria POSは売上ダッシュボード、進行中の注文、メニュー管理、取引履歴でカフェ業務を支援します。", "現金またはMidtrans SnapのQRISで注文を作成できます。取引履歴では検索、ステータス・日付の絞り込み、注文詳細、レシート再印刷が可能で、日・週・月・期間指定のレポートを作成できます。"],
+                features: ["売上ダッシュボードと注文状況の確認。", "現金とMidtrans Snap QRIS決済。", "検索・絞り込み、注文詳細、レシート再印刷に対応した取引履歴。", "売上レポートとプリンター、税、サービス料、決済、店舗情報の設定。"],
+                galleryCaptions: ["Kopiriaのレジ画面"], galleryAlts: ["売上と進行中の注文を表示するKopiriaダッシュボード。"]
+            },
+            waArchive: {
+                category: "生産性 · Androidアプリ",
+                description: "WhatsAppの通知に届いたメッセージ本文を保存し、端末で後から読めるAndroidアプリです。",
+                paragraphs: ["WA Notification Archiveは、対応するWhatsAppとWhatsApp Businessの通知をAndroidが受信した際に本文を保存します。通知を消した後も端末内の記録を確認できます。", "記録はRoomデータベースに保存され、Android Keystoreの鍵でAES-GCM暗号化されます。アプリはインターネット権限を要求せず、通知に表示されなかったメッセージは復元できません。"],
+                features: ["対応するWhatsApp通知の本文を保存。", "送信元や日時で検索・絞り込み。", "Android KeystoreとAES-GCMによるローカル暗号化。", "サーバーへ送信せずJSONでインポート・エクスポート。"],
+                galleryCaptions: [], galleryAlts: []
+            },
+            digitalInvitation: {
+                category: "デジタル招待状 · Webアプリ",
+                description: "ゲスト別リンク、イベント情報、写真ギャラリー、RSVP、ゲストブックを備えたレスポンシブな結婚式招待状です。",
+                paragraphs: ["個別リンクからゲスト名を表示し、日時、会場、地図、カレンダー、写真ギャラリーを案内します。", "音楽や動画に加え、RSVPとメッセージ投稿に対応します。回答とメッセージはSupabaseに保存され、設定を変更して別のイベントにも利用できます。"],
+                features: ["ゲストごとの招待リンク。", "イベント日時、地図、カレンダー。", "写真、音楽、動画。", "Supabaseを使ったRSVPとゲストブック。"],
+                galleryCaptions: ["招待状の表紙"], galleryAlts: ["MiaとFaridのデジタル結婚式招待状の表紙。"]
+            },
+            botemsMotor: {
+                category: "整備サービス · Webアプリ",
+                description: "サービス一覧、アップグレード見積もり、作業注文の追跡、予約機能を備えたバイク整備工場のサイトです。",
+                paragraphs: ["Botems Motorは整備サービス、アップグレードプラン、作業注文トラッカー、実績紹介、電子チケットを発行する予約フォームをまとめています。", "ReactサイトはREST APIに接続し、予約と作業注文をPostgreSQLに保存します。スタッフはチケットコードから予約を探して作業情報を管理できます。"],
+                features: ["整備サービスとアップグレードプランの一覧。", "アップグレード料金の見積もり。", "サービスコードによる作業状況の確認。", "電子チケット付き予約とPostgreSQL対応REST API。"],
+                galleryCaptions: ["Botems Motorのホームページ"], galleryAlts: ["Botems Motorの整備サービスを紹介するトップページ。"]
+            }
+        },
+        ru: {
+            kopiria: {
+                category: "Касса кафе · Веб-приложение",
+                description: "Kopiria — кассовая система для заказов, оплаты наличными и QRIS, транзакций, отчётов и настроек кафе.",
+                paragraphs: ["Kopiria POS помогает вести работу кафе с помощью панели продаж, списка активных заказов, управления меню и истории транзакций.", "Кассир может оформить заказ с оплатой наличными или через QRIS в Midtrans Snap. В истории доступны поиск, фильтры по статусу и дате, детали заказа и повторная печать чека. Отчёты формируются за день, неделю, месяц или выбранный период."],
+                features: ["Панель продаж и контроль активных заказов.", "Оплата наличными и QRIS через Midtrans Snap.", "Поиск и фильтры в истории, детали заказа и повторная печать чека.", "Отчёты и настройки принтера, налогов, сервисного сбора, платежей и данных кафе."],
+                galleryCaptions: ["Кассовая панель Kopiria"], galleryAlts: ["Панель Kopiria с итогами продаж и активными заказами."]
+            },
+            waArchive: {
+                category: "Продуктивность · Приложение Android",
+                description: "Приложение Android сохраняет текст сообщений WhatsApp из уведомлений для последующего чтения на устройстве.",
+                paragraphs: ["WA Notification Archive сохраняет текст из поддерживаемых уведомлений WhatsApp и WhatsApp Business, полученных Android. Локальная копия остаётся после удаления уведомления.", "Архив хранится в базе Room на устройстве и шифруется AES-GCM с ключом Android Keystore. Приложение не запрашивает доступ к интернету; сообщения, не показанные в уведомлениях, восстановить нельзя."],
+                features: ["Сохранение текста поддерживаемых уведомлений WhatsApp.", "Поиск и фильтры по источнику и времени.", "Локальное шифрование Android Keystore и AES-GCM.", "Импорт и экспорт JSON без передачи данных серверу."],
+                galleryCaptions: [], galleryAlts: []
+            },
+            digitalInvitation: {
+                category: "Цифровое приглашение · Веб-приложение",
+                description: "Адаптивное свадебное приглашение с персональными ссылками гостей, информацией о событии, галереей, RSVP и гостевой книгой.",
+                paragraphs: ["Персональная ссылка показывает имя гостя и сведения о времени, месте, карте, календаре и фотогалерее события.", "Гости могут посмотреть музыку и видео, подтвердить присутствие и оставить сообщение. Ответы и записи гостевой книги сохраняются в Supabase; шаблон настраивается для других мероприятий."],
+                features: ["Персональные ссылки для гостей.", "Расписание, карта и ссылка на календарь.", "Фотогалерея, музыка и видео.", "RSVP и гостевая книга на базе Supabase."],
+                galleryCaptions: ["Обложка свадебного приглашения"], galleryAlts: ["Обложка цифрового свадебного приглашения Mia и Farid."]
+            },
+            botemsMotor: {
+                category: "Услуги мастерской · Веб-приложение",
+                description: "Сайт мотосервиса с каталогом услуг, расчётом улучшений, отслеживанием заказ-нарядов и записью на обслуживание.",
+                paragraphs: ["Botems Motor объединяет услуги мастерской, пакеты улучшений, отслеживание заказ-нарядов, портфолио и форму записи с электронным кодом билета.", "Сайт на React использует REST API, который хранит записи и заказ-наряды в PostgreSQL. Сотрудники могут найти запись по коду и управлять данными заказа."],
+                features: ["Каталог услуг и пакетов улучшений.", "Расчёт стоимости улучшений.", "Проверка статуса заказа по коду обслуживания.", "Запись с электронным билетом и REST API на PostgreSQL."],
+                galleryCaptions: ["Главная страница Botems Motor"], galleryAlts: ["Главная страница сайта услуг Botems Motor."]
+            }
+        }
+    };
+    Object.entries(addedProjectDetails).forEach(([locale, content]) => {
+        projectDetails[locale] = { ...projectDetails[locale], ...content };
+    });
+
     const transformProjectText = (source, replacements) => Object.fromEntries(
         Object.entries(source).map(([projectId, content]) => [projectId, Object.fromEntries(
             Object.entries(content).map(([key, value]) => [key, Array.isArray(value)

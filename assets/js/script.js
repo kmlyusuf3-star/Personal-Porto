@@ -78,24 +78,29 @@ const detailedProjectContent = {
             }
         ]
     },
-    cafeProX: {
+    kopiria: {
         category: "Cafe POS · Web Application",
-        description: "Sistem point of sale kafe untuk mengelola pesanan, pembayaran, katalog menu, antrean barista, dan operasional staf.",
+        description: "Kopiria adalah aplikasi kasir kafe untuk mengelola pesanan, pembayaran tunai dan QRIS, transaksi, laporan, serta pengaturan operasional.",
         paragraphs: [
-            "CafePro-X adalah aplikasi POS dan operasional kafe dengan alur kerja terpisah untuk Owner, Cashier/Waiter, Barista/Cook, dan monitor TV Bar/Kitchen.",
-            "Kasir dapat mencatat transaksi tunai, QRIS, kartu, dan e-wallet, mengelola menu serta stok, dan melihat antrean pesanan. Portal pelanggan menyediakan pemesanan dan unggah bukti pembayaran, sementara workspace barista membantu memperbarui progres pesanan.",
-            "Aplikasi juga menyediakan laporan, ekspor data, pengelolaan staf, audit aktivitas, branding, dan app shell PWA. Pencatatan pembayaran berjalan lokal dan belum terhubung ke payment gateway."
+            "Kopiria POS adalah aplikasi kasir untuk operasional kafe dengan dashboard penjualan, daftar pesanan aktif, manajemen menu, dan riwayat transaksi.",
+            "Kasir dapat membuat pesanan untuk pembayaran tunai atau QRIS melalui Midtrans Snap. Riwayat transaksi mendukung pencarian, filter status dan tanggal, detail pesanan, serta cetak ulang struk.",
+            "Aplikasi menyediakan laporan harian, mingguan, bulanan, dan rentang tanggal, serta pengaturan printer, pajak, biaya layanan, pembayaran, kata sandi, identitas kafe, dan footer struk."
         ],
         features: [
-            "POS untuk pesanan dan pencatatan pembayaran.",
-            "Katalog menu, bundel, harga, dan stok.",
-            "Kanban order, workspace Barista/Cook, dan monitor TV.",
-            "Portal pelanggan untuk pemesanan dan unggah bukti pembayaran.",
-            "Laporan operasional, ekspor CSV, dan audit aktivitas.",
-            "Hak akses staf, notifikasi, tema, dan instalasi PWA."
+            "Dashboard penjualan dan pemantauan pesanan aktif.",
+            "Pembuatan pesanan dengan pembayaran tunai atau QRIS Midtrans Snap.",
+            "Riwayat transaksi dengan pencarian, filter, detail, dan cetak ulang struk.",
+            "Laporan penjualan berdasarkan hari, minggu, bulan, atau rentang tanggal.",
+            "Pengaturan printer, pajak, biaya layanan, metode pembayaran, dan identitas kafe."
         ],
-        stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Node.js", "Express 5", "Prisma ORM 8", "PostgreSQL", "Axios", "Zod", "PWA"],
-        gallery: []
+        stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Context API", "Axios", "Zod", "Node.js", "Express", "JWT", "bcryptjs", "Prisma ORM", "PostgreSQL", "REST API", "Midtrans Snap"],
+        gallery: [
+            {
+                src: "assets/img/kopiria-dashboard.jpg",
+                alt: "Dashboard Kopiria dengan ringkasan penjualan dan pesanan aktif.",
+                caption: "Dashboard kasir Kopiria"
+            }
+        ]
     },
     waArchive: {
         category: "Aplikasi Android · Produktivitas",
@@ -112,7 +117,7 @@ const detailedProjectContent = {
             "Impor dan ekspor arsip dalam format JSON.",
             "Penyimpanan hanya di perangkat tanpa koneksi internet aplikasi."
         ],
-        stack: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Kotlin Coroutines", "Flow", "DataStore", "Android Keystore", "KSP", "Gradle"],
+        stack: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Kotlin Coroutines", "Flow", "DataStore", "Android Keystore", "AES-GCM", "KSP", "Gradle"],
         gallery: []
     },
     digitalInvitation: {
@@ -131,7 +136,13 @@ const detailedProjectContent = {
             "Penyimpanan RSVP dan ucapan melalui Supabase."
         ],
         stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "React Hook Form", "Zod", "Framer Motion", "GSAP", "Lucide React"],
-        gallery: []
+        gallery: [
+            {
+                src: "assets/img/undangan-digital-home.png",
+                alt: "Halaman pembuka undangan pernikahan Mia dan Farid.",
+                caption: "Halaman pembuka undangan"
+            }
+        ]
     },
     botemsMotor: {
         category: "Website bengkel · Web Application",
@@ -149,7 +160,13 @@ const detailedProjectContent = {
             "REST API untuk booking dan work order dengan penyimpanan PostgreSQL."
         ],
         stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Motion", "Node.js", "Express", "Prisma ORM 7", "PostgreSQL", "REST API"],
-        gallery: []
+        gallery: [
+            {
+                src: "assets/img/botems-motor-home.png",
+                alt: "Halaman utama website layanan Botems Motor.",
+                caption: "Halaman utama Botems Motor"
+            }
+        ]
     }
 };
 document.addEventListener("DOMContentLoaded", () => {
@@ -160,13 +177,14 @@ document.addEventListener("DOMContentLoaded", () => {
         if (storedLocale && portfolioI18n.locales.includes(storedLocale))
             currentLocale = storedLocale;
     }
-    catch { /* Storage may be unavailable in a restricted browser context. */ }
+    catch (_a) { /* Storage may be unavailable in a restricted browser context. */ }
     let activeProjectTrigger = null;
     let refreshOpenProject = null;
     const aliasKeys = { filterLabel: "ariaFilterLabel", modalClose: "ariaModalClose" };
     const getCopy = (key) => {
-        const dictionary = portfolioI18n.ui[currentLocale] ?? portfolioI18n.ui.id;
-        return dictionary[key] ?? dictionary[aliasKeys[key]] ?? portfolioI18n.ui.id[key] ?? portfolioI18n.ui.id[aliasKeys[key]] ?? key;
+        var _a, _b, _c, _d, _e;
+        const dictionary = (_a = portfolioI18n.ui[currentLocale]) !== null && _a !== void 0 ? _a : portfolioI18n.ui.id;
+        return (_e = (_d = (_c = (_b = dictionary[key]) !== null && _b !== void 0 ? _b : dictionary[aliasKeys[key]]) !== null && _c !== void 0 ? _c : portfolioI18n.ui.id[key]) !== null && _d !== void 0 ? _d : portfolioI18n.ui.id[aliasKeys[key]]) !== null && _e !== void 0 ? _e : key;
     };
     const applyLanguage = (locale) => {
         currentLocale = locale;
@@ -189,6 +207,11 @@ document.addEventListener("DOMContentLoaded", () => {
             if (key)
                 element.setAttribute("aria-label", getCopy(key));
         });
+        document.querySelectorAll("[data-i18n-alt]").forEach((element) => {
+            const key = element.dataset.i18nAlt;
+            if (key)
+                element.setAttribute("alt", getCopy(key));
+        });
         document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
             const key = element.dataset.i18nPlaceholder;
             if (key)
@@ -198,7 +221,7 @@ document.addEventListener("DOMContentLoaded", () => {
             languageSelect.value = locale;
         const visibleProjects = document.querySelectorAll(".project-item:not(.d-none)").length;
         updateProjectCount(visibleProjects);
-        refreshOpenProject?.();
+        refreshOpenProject === null || refreshOpenProject === void 0 ? void 0 : refreshOpenProject();
     };
     const navLinks = document.querySelectorAll(".nav-link");
     const navCollapse = document.getElementById("navbarNav");
@@ -214,12 +237,13 @@ document.addEventListener("DOMContentLoaded", () => {
         navLinks.forEach((link) => {
             link.classList.toggle("active-link", link.hash === "#" + currentSection);
         });
-        navbar?.classList.toggle("scrolled", window.scrollY > 8);
+        navbar === null || navbar === void 0 ? void 0 : navbar.classList.toggle("scrolled", window.scrollY > 8);
     };
     navLinks.forEach((link) => {
         link.addEventListener("click", () => {
-            if (navCollapse?.classList.contains("show")) {
-                document.querySelector(".navbar-toggler")?.click();
+            var _a;
+            if (navCollapse === null || navCollapse === void 0 ? void 0 : navCollapse.classList.contains("show")) {
+                (_a = document.querySelector(".navbar-toggler")) === null || _a === void 0 ? void 0 : _a.click();
             }
         });
     });
@@ -250,15 +274,17 @@ document.addEventListener("DOMContentLoaded", () => {
     };
     projectCards.forEach((card) => {
         card.addEventListener("click", (event) => {
+            var _a;
             const target = event.target;
             if (target instanceof Element && target.closest(".project-open, .live-link"))
                 return;
-            card.querySelector(".project-open")?.click();
+            (_a = card.querySelector(".project-open")) === null || _a === void 0 ? void 0 : _a.click();
         });
     });
     filterButtons.forEach((button) => {
         button.addEventListener("click", () => {
-            const activeFilter = button.dataset.filter ?? "all";
+            var _a;
+            const activeFilter = (_a = button.dataset.filter) !== null && _a !== void 0 ? _a : "all";
             let visibleCount = 0;
             filterButtons.forEach((item) => {
                 const isActive = item === button;
@@ -272,10 +298,12 @@ document.addEventListener("DOMContentLoaded", () => {
                     visibleCount += 1;
             });
             updateProjectCount(visibleCount);
-            emptyFilter?.classList.toggle("d-none", visibleCount > 0);
+            emptyFilter === null || emptyFilter === void 0 ? void 0 : emptyFilter.classList.toggle("d-none", visibleCount > 0);
         });
     });
     const renderProjectModal = (trigger) => {
+        var _a;
+        var _b, _c, _d, _e, _f, _g, _h, _j, _k, _l, _m, _o, _p, _q, _r, _s, _t;
         const title = document.getElementById("projectModalTitle");
         const category = document.getElementById("projectModalCategory");
         const description = document.getElementById("projectModalDescription");
@@ -287,26 +315,30 @@ document.addEventListener("DOMContentLoaded", () => {
         const featureList = document.getElementById("projectModalFeatures");
         const gallery = document.getElementById("projectModalGallery");
         const dialog = document.getElementById("projectModalDialog");
-        const projectId = trigger.dataset.projectId ?? "";
+        const projectId = (_b = trigger.dataset.projectId) !== null && _b !== void 0 ? _b : "";
         const details = detailedProjectContent[projectId];
-        const localized = portfolioI18n.projectDetails[currentLocale]?.[projectId];
+        const localized = (_a = portfolioI18n.projectDetails[currentLocale]) === null || _a === void 0 ? void 0 : _a[projectId];
         const projectCopy = {
             serasi: { category: "categorySerasi", description: "cardSerasi", detail: "cardSerasi" },
             jajanbuah: { category: "categoryJajan", description: "cardJajan", detail: "cardJajan" },
             taskManager: { category: "categoryWeb", description: "cardTask", detail: "detailTask" },
             personalPortfolio: { category: "categoryWeb", description: "cardPortfolio", detail: "detailPortfolio" },
             ecommerceMini: { category: "categoryWeb", description: "cardCommerce", detail: "detailCommerce" },
-            lunaLev: { category: "categoryLanding", description: "cardLuna", detail: "detailLuna" }
+            lunaLev: { category: "categoryLanding", description: "cardLuna", detail: "detailLuna" },
+            kopiria: { category: "categoryKopiria", description: "cardKopiria", detail: "cardKopiria" },
+            waArchive: { category: "categoryWaArchive", description: "cardWaArchive", detail: "cardWaArchive" },
+            digitalInvitation: { category: "categoryInvitation", description: "cardInvitation", detail: "cardInvitation" },
+            botemsMotor: { category: "categoryBotems", description: "cardBotems", detail: "cardBotems" }
         };
         const copyKeys = projectCopy[projectId];
         if (title)
-            title.textContent = trigger.dataset.title ?? "Proyek";
+            title.textContent = (_c = trigger.dataset.title) !== null && _c !== void 0 ? _c : "Proyek";
         if (category)
-            category.textContent = localized?.category ?? (details ? getCopy(copyKeys?.category ?? "") : getCopy("categoryWeb"));
+            category.textContent = (_d = localized === null || localized === void 0 ? void 0 : localized.category) !== null && _d !== void 0 ? _d : (details ? getCopy((_e = copyKeys === null || copyKeys === void 0 ? void 0 : copyKeys.category) !== null && _e !== void 0 ? _e : "") : getCopy("categoryWeb"));
         if (description)
-            description.textContent = localized?.description ?? details?.description ?? getCopy(copyKeys?.description ?? "") ?? trigger.dataset.description ?? "";
+            description.textContent = (_k = (_j = (_h = (_f = localized === null || localized === void 0 ? void 0 : localized.description) !== null && _f !== void 0 ? _f : getCopy((_g = copyKeys === null || copyKeys === void 0 ? void 0 : copyKeys.description) !== null && _g !== void 0 ? _g : "")) !== null && _h !== void 0 ? _h : details === null || details === void 0 ? void 0 : details.description) !== null && _j !== void 0 ? _j : trigger.dataset.description) !== null && _k !== void 0 ? _k : "";
         if (detail) {
-            const paragraphs = localized?.paragraphs ?? details?.paragraphs ?? [getCopy(copyKeys?.detail ?? "")];
+            const paragraphs = (_m = (_l = localized === null || localized === void 0 ? void 0 : localized.paragraphs) !== null && _l !== void 0 ? _l : details === null || details === void 0 ? void 0 : details.paragraphs) !== null && _m !== void 0 ? _m : [getCopy((_o = copyKeys === null || copyKeys === void 0 ? void 0 : copyKeys.detail) !== null && _o !== void 0 ? _o : "")];
             detail.replaceChildren(...paragraphs.map((text) => {
                 const paragraph = document.createElement("p");
                 paragraph.textContent = text;
@@ -314,7 +346,7 @@ document.addEventListener("DOMContentLoaded", () => {
             }));
         }
         if (featureList && featureSection) {
-            const features = localized?.features ?? details?.features ?? [];
+            const features = (_q = (_p = localized === null || localized === void 0 ? void 0 : localized.features) !== null && _p !== void 0 ? _p : details === null || details === void 0 ? void 0 : details.features) !== null && _q !== void 0 ? _q : [];
             featureList.replaceChildren(...features.map((text) => {
                 const item = document.createElement("li");
                 item.textContent = text;
@@ -323,7 +355,7 @@ document.addEventListener("DOMContentLoaded", () => {
             featureSection.classList.toggle("d-none", features.length === 0);
         }
         if (stack) {
-            const stackItems = details?.stack ?? (trigger.dataset.stack ?? "").split("|").filter((tag) => tag.length > 0);
+            const stackItems = (_r = details === null || details === void 0 ? void 0 : details.stack) !== null && _r !== void 0 ? _r : ((_s = trigger.dataset.stack) !== null && _s !== void 0 ? _s : "").split("|").filter((tag) => tag.length > 0);
             const tags = stackItems
                 .map((tag) => {
                 const chip = document.createElement("span");
@@ -334,57 +366,59 @@ document.addEventListener("DOMContentLoaded", () => {
             stack.replaceChildren(...tags);
         }
         if (gallery) {
-            const images = details?.gallery ?? [];
+            const images = (_t = details === null || details === void 0 ? void 0 : details.gallery) !== null && _t !== void 0 ? _t : [];
             gallery.classList.toggle("d-none", images.length === 0);
             gallery.classList.toggle("project-modal-gallery--single", images.length === 1);
             gallery.replaceChildren(...images.map((item, index) => {
+                var _a, _b;
+                var _c, _d;
                 const figure = document.createElement("figure");
                 figure.className = "project-gallery-card" + (item.portrait ? " project-gallery-card--portrait" : "");
                 const image = document.createElement("img");
                 image.src = item.src;
-                image.alt = localized?.galleryAlts?.[index] ?? item.alt;
+                image.alt = (_c = (_a = localized === null || localized === void 0 ? void 0 : localized.galleryAlts) === null || _a === void 0 ? void 0 : _a[index]) !== null && _c !== void 0 ? _c : item.alt;
                 image.loading = "lazy";
                 const caption = document.createElement("figcaption");
-                caption.textContent = localized?.galleryCaptions?.[index] ?? item.caption;
+                caption.textContent = (_d = (_b = localized === null || localized === void 0 ? void 0 : localized.galleryCaptions) === null || _b === void 0 ? void 0 : _b[index]) !== null && _d !== void 0 ? _d : item.caption;
                 figure.append(image, caption);
                 return figure;
             }));
         }
-        dialog?.classList.toggle("modal-xl", Boolean(details));
-        dialog?.classList.toggle("modal-lg", !details);
+        dialog === null || dialog === void 0 ? void 0 : dialog.classList.toggle("modal-xl", Boolean(details));
+        dialog === null || dialog === void 0 ? void 0 : dialog.classList.toggle("modal-lg", !details);
         const demoUrl = trigger.dataset.link;
         if (demoLink) {
             demoLink.classList.toggle("d-none", !demoUrl);
             if (demoUrl)
                 demoLink.href = demoUrl;
         }
-        noDemoButton?.classList.toggle("d-none", Boolean(demoUrl));
+        noDemoButton === null || noDemoButton === void 0 ? void 0 : noDemoButton.classList.toggle("d-none", Boolean(demoUrl));
     };
     refreshOpenProject = () => {
         if (activeProjectTrigger)
             renderProjectModal(activeProjectTrigger);
     };
     const projectModal = document.getElementById("projectModal");
-    projectModal?.addEventListener("show.bs.modal", (event) => {
+    projectModal === null || projectModal === void 0 ? void 0 : projectModal.addEventListener("show.bs.modal", (event) => {
         const trigger = event.relatedTarget;
         if (!trigger)
             return;
         activeProjectTrigger = trigger;
         renderProjectModal(trigger);
     });
-    projectModal?.addEventListener("hidden.bs.modal", () => { activeProjectTrigger = null; });
-    languageSelect?.addEventListener("change", () => {
+    projectModal === null || projectModal === void 0 ? void 0 : projectModal.addEventListener("hidden.bs.modal", () => { activeProjectTrigger = null; });
+    languageSelect === null || languageSelect === void 0 ? void 0 : languageSelect.addEventListener("change", () => {
         const locale = languageSelect.value;
         if (!portfolioI18n.locales.includes(locale))
             return;
         try {
             localStorage.setItem("portfolio_language", locale);
         }
-        catch { /* Continue without persistence. */ }
+        catch (_a) { /* Continue without persistence. */ }
         applyLanguage(locale);
     });
     const contactForm = document.getElementById("contactForm");
-    contactForm?.addEventListener("submit", (event) => {
+    contactForm === null || contactForm === void 0 ? void 0 : contactForm.addEventListener("submit", (event) => {
         event.preventDefault();
         const name = document.getElementById("senderName").value.trim();
         const email = document.getElementById("senderEmail").value.trim();
@@ -399,4 +433,3 @@ document.addEventListener("DOMContentLoaded", () => {
         year.textContent = String(new Date().getFullYear());
     applyLanguage(currentLocale);
 });
-//# sourceMappingURL=script.js.map

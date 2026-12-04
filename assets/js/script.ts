@@ -103,24 +103,29 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
             }
         ]
     },
-    cafeProX: {
+    kopiria: {
         category: "Cafe POS · Web Application",
-        description: "Sistem point of sale kafe untuk mengelola pesanan, pembayaran, katalog menu, antrean barista, dan operasional staf.",
+        description: "Kopiria adalah aplikasi kasir kafe untuk mengelola pesanan, pembayaran tunai dan QRIS, transaksi, laporan, serta pengaturan operasional.",
         paragraphs: [
-            "CafePro-X adalah aplikasi POS dan operasional kafe dengan alur kerja terpisah untuk Owner, Cashier/Waiter, Barista/Cook, dan monitor TV Bar/Kitchen.",
-            "Kasir dapat mencatat transaksi tunai, QRIS, kartu, dan e-wallet, mengelola menu serta stok, dan melihat antrean pesanan. Portal pelanggan menyediakan pemesanan dan unggah bukti pembayaran, sementara workspace barista membantu memperbarui progres pesanan.",
-            "Aplikasi juga menyediakan laporan, ekspor data, pengelolaan staf, audit aktivitas, branding, dan app shell PWA. Pencatatan pembayaran berjalan lokal dan belum terhubung ke payment gateway."
+            "Kopiria POS adalah aplikasi kasir untuk operasional kafe dengan dashboard penjualan, daftar pesanan aktif, manajemen menu, dan riwayat transaksi.",
+            "Kasir dapat membuat pesanan untuk pembayaran tunai atau QRIS melalui Midtrans Snap. Riwayat transaksi mendukung pencarian, filter status dan tanggal, detail pesanan, serta cetak ulang struk.",
+            "Aplikasi menyediakan laporan harian, mingguan, bulanan, dan rentang tanggal, serta pengaturan printer, pajak, biaya layanan, pembayaran, kata sandi, identitas kafe, dan footer struk."
         ],
         features: [
-            "POS untuk pesanan dan pencatatan pembayaran.",
-            "Katalog menu, bundel, harga, dan stok.",
-            "Kanban order, workspace Barista/Cook, dan monitor TV.",
-            "Portal pelanggan untuk pemesanan dan unggah bukti pembayaran.",
-            "Laporan operasional, ekspor CSV, dan audit aktivitas.",
-            "Hak akses staf, notifikasi, tema, dan instalasi PWA."
+            "Dashboard penjualan dan pemantauan pesanan aktif.",
+            "Pembuatan pesanan dengan pembayaran tunai atau QRIS Midtrans Snap.",
+            "Riwayat transaksi dengan pencarian, filter, detail, dan cetak ulang struk.",
+            "Laporan penjualan berdasarkan hari, minggu, bulan, atau rentang tanggal.",
+            "Pengaturan printer, pajak, biaya layanan, metode pembayaran, dan identitas kafe."
         ],
-        stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Node.js", "Express 5", "Prisma ORM 8", "PostgreSQL", "Axios", "Zod", "PWA"],
-        gallery: []
+        stack: ["React", "Vite", "TypeScript", "Tailwind CSS", "shadcn/ui", "Context API", "Axios", "Zod", "Node.js", "Express", "JWT", "bcryptjs", "Prisma ORM", "PostgreSQL", "REST API", "Midtrans Snap"],
+        gallery: [
+            {
+                src: "assets/img/kopiria-dashboard.jpg",
+                alt: "Dashboard Kopiria dengan ringkasan penjualan dan pesanan aktif.",
+                caption: "Dashboard kasir Kopiria"
+            }
+        ]
     },
     waArchive: {
         category: "Aplikasi Android · Produktivitas",
@@ -137,7 +142,7 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
             "Impor dan ekspor arsip dalam format JSON.",
             "Penyimpanan hanya di perangkat tanpa koneksi internet aplikasi."
         ],
-        stack: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Kotlin Coroutines", "Flow", "DataStore", "Android Keystore", "KSP", "Gradle"],
+        stack: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Kotlin Coroutines", "Flow", "DataStore", "Android Keystore", "AES-GCM", "KSP", "Gradle"],
         gallery: []
     },
     digitalInvitation: {
@@ -156,7 +161,13 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
             "Penyimpanan RSVP dan ucapan melalui Supabase."
         ],
         stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "React Hook Form", "Zod", "Framer Motion", "GSAP", "Lucide React"],
-        gallery: []
+        gallery: [
+            {
+                src: "assets/img/undangan-digital-home.png",
+                alt: "Halaman pembuka undangan pernikahan Mia dan Farid.",
+                caption: "Halaman pembuka undangan"
+            }
+        ]
     },
     botemsMotor: {
         category: "Website bengkel · Web Application",
@@ -174,7 +185,13 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
             "REST API untuk booking dan work order dengan penyimpanan PostgreSQL."
         ],
         stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Motion", "Node.js", "Express", "Prisma ORM 7", "PostgreSQL", "REST API"],
-        gallery: []
+        gallery: [
+            {
+                src: "assets/img/botems-motor-home.png",
+                alt: "Halaman utama website layanan Botems Motor.",
+                caption: "Halaman utama Botems Motor"
+            }
+        ]
     }
 };
 
@@ -210,6 +227,10 @@ document.addEventListener("DOMContentLoaded", () => {
         document.querySelectorAll<HTMLElement>("[data-i18n-aria]").forEach((element) => {
             const key = element.dataset.i18nAria;
             if (key) element.setAttribute("aria-label", getCopy(key));
+        });
+        document.querySelectorAll<HTMLElement>("[data-i18n-alt]").forEach((element) => {
+            const key = element.dataset.i18nAlt;
+            if (key) element.setAttribute("alt", getCopy(key));
         });
         document.querySelectorAll<HTMLInputElement | HTMLTextAreaElement>("[data-i18n-placeholder]").forEach((element) => {
             const key = element.dataset.i18nPlaceholder;
@@ -321,12 +342,16 @@ document.addEventListener("DOMContentLoaded", () => {
             taskManager: { category: "categoryWeb", description: "cardTask", detail: "detailTask" },
             personalPortfolio: { category: "categoryWeb", description: "cardPortfolio", detail: "detailPortfolio" },
             ecommerceMini: { category: "categoryWeb", description: "cardCommerce", detail: "detailCommerce" },
-            lunaLev: { category: "categoryLanding", description: "cardLuna", detail: "detailLuna" }
+            lunaLev: { category: "categoryLanding", description: "cardLuna", detail: "detailLuna" },
+            kopiria: { category: "categoryKopiria", description: "cardKopiria", detail: "cardKopiria" },
+            waArchive: { category: "categoryWaArchive", description: "cardWaArchive", detail: "cardWaArchive" },
+            digitalInvitation: { category: "categoryInvitation", description: "cardInvitation", detail: "cardInvitation" },
+            botemsMotor: { category: "categoryBotems", description: "cardBotems", detail: "cardBotems" }
         };
         const copyKeys = projectCopy[projectId];
         if (title) title.textContent = trigger.dataset.title ?? "Proyek";
         if (category) category.textContent = localized?.category ?? (details ? getCopy(copyKeys?.category ?? "") : getCopy("categoryWeb"));
-        if (description) description.textContent = localized?.description ?? details?.description ?? getCopy(copyKeys?.description ?? "") ?? trigger.dataset.description ?? "";
+        if (description) description.textContent = localized?.description ?? getCopy(copyKeys?.description ?? "") ?? details?.description ?? trigger.dataset.description ?? "";
         if (detail) {
             const paragraphs = localized?.paragraphs ?? details?.paragraphs ?? [getCopy(copyKeys?.detail ?? "")];
             detail.replaceChildren(...paragraphs.map((text) => {

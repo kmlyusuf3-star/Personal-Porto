@@ -139,7 +139,7 @@
                             <h3 data-i18n="skillFrontendTitle">Frontend</h3>
                             <p data-i18n="skillFrontendCopy">Menyusun antarmuka yang responsif dan mudah digunakan.</p>
                             <ul class="skill-tags">
-                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React.js</li><li>Bootstrap</li><li>PWA</li>
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React.js</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Context API</li><li>Axios</li><li>Zod</li><li>React Hook Form</li><li>Framer Motion</li><li>Motion</li><li>GSAP</li><li>Lucide React</li><li>Bootstrap</li><li>PWA</li>
                             </ul>
                         </div>
                     </article>
@@ -149,7 +149,7 @@
                             <h3 data-i18n="skillBackendTitle">Backend</h3>
                             <p data-i18n="skillBackendCopy">Membangun logika aplikasi dan layanan web.</p>
                             <ul class="skill-tags">
-                                <li>Node.js</li><li>Express.js</li><li>PHP</li><li>REST API</li>
+                                <li>Node.js</li><li>Express.js</li><li>PHP</li><li>REST API</li><li>JWT</li><li>bcryptjs</li><li>Midtrans Snap</li>
                             </ul>
                         </div>
                     </article>
@@ -159,7 +159,7 @@
                             <h3 data-i18n="skillDataTitle">Database &amp; ORM</h3>
                             <p data-i18n="skillDataCopy">Mengelola data dan interaksi aplikasi dengan database.</p>
                             <ul class="skill-tags">
-                                <li>MySQL</li><li>PostgreSQL</li><li>Prisma ORM</li>
+                                <li>MySQL</li><li>PostgreSQL</li><li>Prisma ORM</li><li>Supabase</li><li>Room</li>
                             </ul>
                         </div>
                     </article>
@@ -170,6 +170,16 @@
                             <p data-i18n="skillWorkflowCopy">Kolaborasi dan pengelolaan kode sehari-hari.</p>
                             <ul class="skill-tags">
                                 <li>Git</li><li>GitHub</li><li>Figma</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-phone"></i></div>
+                        <div>
+                            <h3 data-i18n="skillMobileTitle">Mobile</h3>
+                            <p data-i18n="skillMobileCopy">Teknologi untuk membangun aplikasi Android.</p>
+                            <ul class="skill-tags">
+                                <li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Kotlin Coroutines</li><li>Flow</li><li>DataStore</li><li>Android Keystore</li><li>AES-GCM</li><li>KSP</li><li>Gradle</li>
                             </ul>
                         </div>
                     </article>
@@ -309,17 +319,15 @@
 
                     <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
                         <article class="project-card">
-                            <div class="project-art art-cafepro">
-                                <span class="art-index">07 — <span data-i18n="typeWeb">WEB APP</span></span>
-                                <span class="project-art-icon" aria-hidden="true"><i class="bi bi-cup-hot"></i></span>
-                                <span class="art-title">CafePro-X</span>
-                                <span class="art-caption">POINT OF SALE · CAFE OPERATIONS</span>
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/kopiria-dashboard.jpg" alt="Tangkapan layar dashboard kasir Kopiria" data-i18n-alt="kopiriaImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="kopiriaArtCaption">CAFE POS DASHBOARD</span>
                             </div>
                             <div class="project-content">
-                                <div class="project-type">Cafe POS &amp; Operations</div>
-                                <h3>CafePro-X</h3>
-                                <p>POS kafe untuk mengelola pesanan, pembayaran, menu, antrean barista, dan operasional staf.</p>
-                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="cafeProX" data-title="CafePro-X">
+                                <div class="project-type" data-i18n="typeKopiria">Cafe POS &amp; Operations</div>
+                                <h3>Kopiria</h3>
+                                <p data-i18n="cardKopiria">POS kafe untuk mengelola pesanan, pembayaran tunai dan QRIS, transaksi, laporan, serta pengaturan operasional.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="kopiria" data-title="Kopiria">
                                     <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </button>
                             </div>
@@ -329,15 +337,15 @@
                     <div class="col-md-6 col-xl-4 project-item" data-category="mobile-app">
                         <article class="project-card">
                             <div class="project-art art-waarchive">
-                                <span class="art-index">08 — ANDROID APP</span>
+                                <span class="art-index" data-i18n="waArtIndex">08 — ANDROID APP</span>
                                 <span class="project-art-icon" aria-hidden="true"><i class="bi bi-archive"></i></span>
                                 <span class="art-title">WA Archive</span>
-                                <span class="art-caption">PRIVATE · ON-DEVICE ARCHIVE</span>
+                                <span class="art-caption" data-i18n="waArtCaption">PRIVATE · ON-DEVICE ARCHIVE</span>
                             </div>
                             <div class="project-content">
-                                <div class="project-type">Aplikasi Android</div>
+                                <div class="project-type" data-i18n="typeWaArchive">Aplikasi Android</div>
                                 <h3>WA Notification Archive</h3>
-                                <p>Mengarsipkan teks pesan WhatsApp yang tampil di notifikasi agar dapat dibaca kembali di perangkat.</p>
+                                <p data-i18n="cardWaArchive">Mengarsipkan teks pesan WhatsApp yang tampil di notifikasi agar dapat dibaca kembali di perangkat.</p>
                                 <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="waArchive" data-title="WA Notification Archive">
                                     <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </button>
@@ -347,16 +355,14 @@
 
                     <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
                         <article class="project-card">
-                            <div class="project-art art-invitation">
-                                <span class="art-index">09 — DIGITAL INVITATION</span>
-                                <span class="project-art-icon" aria-hidden="true"><i class="bi bi-envelope-heart"></i></span>
-                                <span class="art-title">Undangan Digital</span>
-                                <span class="art-caption">A PERSONAL WEDDING EXPERIENCE</span>
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/undangan-digital-home.png" alt="Tangkapan layar halaman pembuka Undangan Digital Mia dan Farid" data-i18n-alt="invitationImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="invitationArtCaption">WEDDING INVITATION · MIA &amp; FARID</span>
                             </div>
                             <div class="project-content">
-                                <div class="project-type">Wedding Web App</div>
+                                <div class="project-type" data-i18n="typeInvitation">Wedding Web App</div>
                                 <h3>Undangan Digital</h3>
-                                <p>Undangan pernikahan responsif dengan nama tamu personal, detail acara, galeri, RSVP, dan ucapan.</p>
+                                <p data-i18n="cardInvitation">Undangan pernikahan responsif dengan nama tamu personal, detail acara, galeri, RSVP, dan ucapan.</p>
                                 <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="digitalInvitation" data-title="Undangan Digital">
                                     <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </button>
@@ -366,16 +372,14 @@
 
                     <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
                         <article class="project-card">
-                            <div class="project-art art-botems">
-                                <span class="art-index">10 — WORKSHOP PLATFORM</span>
-                                <span class="project-art-icon" aria-hidden="true"><i class="bi bi-speedometer2"></i></span>
-                                <span class="art-title">BOTEM'S MOTOR</span>
-                                <span class="art-caption">SERVICE · BOOKING · WORK ORDER</span>
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/botems-motor-home.png" alt="Tangkapan layar halaman utama website Botems Motor" data-i18n-alt="botemsImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="botemsArtCaption">BOTEMS MOTOR · HOMEPAGE</span>
                             </div>
                             <div class="project-content">
-                                <div class="project-type">Website Bengkel</div>
+                                <div class="project-type" data-i18n="typeBotems">Website Bengkel</div>
                                 <h3>Botems Motor</h3>
-                                <p>Website bengkel motor dengan katalog servis, kalkulator upgrade, pelacakan work order, dan booking.</p>
+                                <p data-i18n="cardBotems">Website bengkel motor dengan katalog servis, kalkulator upgrade, pelacakan work order, dan booking.</p>
                                 <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="botemsMotor" data-title="Botems Motor">
                                     <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                                 </button>
