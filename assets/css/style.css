@@ -387,6 +387,18 @@ a { color: inherit; }
 .art-commerce::before { position: absolute; right: -45px; bottom: -135px; width: 310px; height: 310px; border: 1px solid rgba(41,65,61,.22); border-radius: 50%; content: ""; }
 .commerce-icon { background: #f7fbf8; color: #456d63; }
 .art-commerce .art-title { font-size: 1.6rem; letter-spacing: .02em; }
+.project-art-icon { position: relative; z-index: 1; display: grid; width: 54px; height: 54px; place-items: center; margin-bottom: .55rem; border: 1px solid currentColor; border-radius: 50%; font-size: 1.4rem; }
+.art-cafepro { align-items: flex-start; background: #eadfd2; color: #543c2e; }
+.art-cafepro::after { position: absolute; right: -45px; bottom: -145px; width: 300px; height: 300px; border: 1px solid rgba(84,60,46,.2); border-radius: 50%; content: ""; }
+.art-waarchive { align-items: flex-start; background: #dce9e3; color: #285448; }
+.art-waarchive::after { position: absolute; right: 28px; top: 35px; width: 165px; height: 165px; border: 1px solid rgba(40,84,72,.19); border-radius: 50%; content: ""; }
+.art-invitation { align-items: flex-start; background: #eee3e2; color: #765052; }
+.art-invitation::before, .art-invitation::after { position: absolute; right: 26px; top: 30px; width: 160px; height: 160px; border: 1px solid rgba(118,80,82,.18); border-radius: 50%; content: ""; }
+.art-invitation::after { right: 45px; top: 49px; width: 122px; height: 122px; }
+.art-botems { align-items: flex-start; background: #292d2f; color: #f2eeee; }
+.art-botems::after { position: absolute; right: -22px; bottom: -128px; width: 285px; height: 285px; border: 1px solid rgba(222,57,67,.58); border-radius: 50%; content: ""; }
+.art-botems .project-art-icon { color: #ed5b62; }
+.art-botems .art-caption { color: #ed9b9f; }
 .art-photo { display: block; background: #e5e7e1; }
 .art-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
 .project-card:hover .art-photo img { transform: scale(1.035); }

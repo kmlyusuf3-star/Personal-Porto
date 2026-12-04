@@ -102,6 +102,79 @@ const detailedProjectContent: Record<string, ProjectDetailContent> = {
                 portrait: true
             }
         ]
+    },
+    cafeProX: {
+        category: "Cafe POS · Web Application",
+        description: "Sistem point of sale kafe untuk mengelola pesanan, pembayaran, katalog menu, antrean barista, dan operasional staf.",
+        paragraphs: [
+            "CafePro-X adalah aplikasi POS dan operasional kafe dengan alur kerja terpisah untuk Owner, Cashier/Waiter, Barista/Cook, dan monitor TV Bar/Kitchen.",
+            "Kasir dapat mencatat transaksi tunai, QRIS, kartu, dan e-wallet, mengelola menu serta stok, dan melihat antrean pesanan. Portal pelanggan menyediakan pemesanan dan unggah bukti pembayaran, sementara workspace barista membantu memperbarui progres pesanan.",
+            "Aplikasi juga menyediakan laporan, ekspor data, pengelolaan staf, audit aktivitas, branding, dan app shell PWA. Pencatatan pembayaran berjalan lokal dan belum terhubung ke payment gateway."
+        ],
+        features: [
+            "POS untuk pesanan dan pencatatan pembayaran.",
+            "Katalog menu, bundel, harga, dan stok.",
+            "Kanban order, workspace Barista/Cook, dan monitor TV.",
+            "Portal pelanggan untuk pemesanan dan unggah bukti pembayaran.",
+            "Laporan operasional, ekspor CSV, dan audit aktivitas.",
+            "Hak akses staf, notifikasi, tema, dan instalasi PWA."
+        ],
+        stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Node.js", "Express 5", "Prisma ORM 8", "PostgreSQL", "Axios", "Zod", "PWA"],
+        gallery: []
+    },
+    waArchive: {
+        category: "Aplikasi Android · Produktivitas",
+        description: "Aplikasi Android yang mengarsipkan teks pesan WhatsApp yang tampil di notifikasi agar dapat dibaca kembali di perangkat.",
+        paragraphs: [
+            "WA Notification Archive menyimpan teks yang benar-benar diterima Android melalui notifikasi WhatsApp. Arsip tetap dapat dibaca setelah notifikasi dihapus dari panel perangkat atau pesan sumber tidak lagi tersedia.",
+            "Arsip disimpan secara lokal di database Room. Nama pengirim, isi pesan, dan nama grup dienkripsi dengan AES-GCM menggunakan kunci Android Keystore; aplikasi tidak meminta izin internet dan tidak mengirim pesan ke server.",
+            "Pengguna dapat mencari dan menyaring arsip, mengimpor atau mengekspornya sebagai JSON, serta mengelola pengaturan dan akses notifikasi dari aplikasi. Pesan yang tidak pernah tampil pada notifikasi tidak dapat dipulihkan."
+        ],
+        features: [
+            "Mencatat notifikasi WhatsApp dan WhatsApp Business yang didukung Android.",
+            "Pencarian dan filter arsip berdasarkan sumber serta waktu.",
+            "Enkripsi lokal dengan Android Keystore dan AES-GCM.",
+            "Impor dan ekspor arsip dalam format JSON.",
+            "Penyimpanan hanya di perangkat tanpa koneksi internet aplikasi."
+        ],
+        stack: ["Kotlin", "Jetpack Compose", "Material 3", "Room", "Kotlin Coroutines", "Flow", "DataStore", "Android Keystore", "KSP", "Gradle"],
+        gallery: []
+    },
+    digitalInvitation: {
+        category: "Undangan digital · Web Application",
+        description: "Undangan pernikahan responsif dengan tautan nama tamu personal, informasi acara, galeri, RSVP, dan ucapan.",
+        paragraphs: [
+            "Undangan Digital adalah pengalaman undangan pernikahan mobile-first yang menampilkan nama tamu dari tautan khusus, lengkap dengan detail waktu dan lokasi acara, peta, kalender, serta galeri foto.",
+            "Halaman undangan dilengkapi pembuka animatif, musik dan video, RSVP, serta kolom ucapan. RSVP dan ucapan divalidasi di browser dan server, lalu disimpan melalui Supabase; daftar ucapan terbaru dapat diperbarui secara realtime.",
+            "Konten pasangan, acara, lokasi, dan aset dapat diubah melalui konfigurasi proyek sehingga templat dapat disesuaikan untuk acara lain."
+        ],
+        features: [
+            "Tautan undangan dengan nama penerima yang dipersonalisasi.",
+            "Detail acara, lokasi peta, dan kalender.",
+            "Galeri foto, musik, dan video.",
+            "Form RSVP dan ucapan dengan validasi klien serta server.",
+            "Penyimpanan RSVP dan ucapan melalui Supabase."
+        ],
+        stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind CSS 4", "Supabase", "React Hook Form", "Zod", "Framer Motion", "GSAP", "Lucide React"],
+        gallery: []
+    },
+    botemsMotor: {
+        category: "Website bengkel · Web Application",
+        description: "Website bengkel motor untuk menampilkan layanan, menghitung paket upgrade, mengecek work order, dan membuat booking servis.",
+        paragraphs: [
+            "Botems Motor menghadirkan katalog layanan bengkel, kalkulator upgrade motor, tracker work order, portofolio, dan formulir booking yang menghasilkan kode e-ticket.",
+            "Backend REST API menyediakan penyimpanan booking dan work order menggunakan PostgreSQL. Frontend juga memuat contoh work order untuk memperlihatkan tahap pengerjaan servis secara jelas.",
+            "Pelanggan dapat mengisi data motor, tanggal, layanan, dan catatan booking. Staf bengkel dapat menggunakan kode tiket untuk mencari booking dan mengelola informasi work order melalui API."
+        ],
+        features: [
+            "Katalog servis dan paket upgrade motor.",
+            "Kalkulator estimasi paket dan pilihan perawatan.",
+            "Tracker status work order berdasarkan kode servis.",
+            "Form booking dengan kode e-ticket.",
+            "REST API untuk booking dan work order dengan penyimpanan PostgreSQL."
+        ],
+        stack: ["React 19", "TypeScript", "Vite 8", "Tailwind CSS 4", "Motion", "Node.js", "Express", "Prisma ORM 7", "PostgreSQL", "REST API"],
+        gallery: []
     }
 };
 
