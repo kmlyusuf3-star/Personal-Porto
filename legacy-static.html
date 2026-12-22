@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f0">
+    <meta name="description" content="Portofolio Yusuf Kamal, Fullstack Developer yang membangun pengalaman web yang rapi, fungsional, dan mudah digunakan.">
+    <title>Yusuf Kamal — Fullstack Developer</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" type="image/png" href="assets/img/yklogo.png">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top" aria-label="Navigasi utama" data-i18n-aria="ariaNavMain">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Yusuf Kamal, kembali ke beranda">
+                <img src="assets/img/yklogo.png" alt="" class="brand-logo">
+                <span class="brand-copy">
+                    <strong>Yusuf Kamal</strong>
+                    <small>Fullstack Developer</small>
+                </span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Buka navigasi" data-i18n-aria="ariaOpenNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active-link" href="#home" data-i18n="navHome">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navAbout">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="navSkills">Keahlian</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navProjects">Proyek</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">Kontak</a></li>
+                </ul>
+                <div class="language-control">
+                    <i class="bi bi-translate" aria-hidden="true"></i>
+                    <label for="languageSelect" class="visually-hidden" data-i18n="languageLabel">Bahasa halaman</label>
+                    <select id="languageSelect" aria-label="Ubah bahasa halaman" data-i18n-aria="languageLabel">
+                        <option value="id">Indonesia</option>
+                        <option value="en-US">English (US)</option>
+                        <option value="en-GB">English (UK)</option>
+                        <option value="de">Deutsch</option>
+                        <option value="zh-CN">中文</option>
+                        <option value="ja">日本語</option>
+                        <option value="ru">Русский</option>
+                    </select>
+                </div>
+                <button type="button" id="portfolioModeSwitch" class="btn btn-outline-forest nav-portfolio-switch ms-lg-2" aria-label="Beralih ke portofolio Graphic Designer" data-i18n-aria="switchDesignerPortfolio">
+                    <i class="bi bi-brush" aria-hidden="true"></i>
+                    <span data-i18n="portfolioDesigner">Graphic Designer</span>
+                </button>
+                <a href="https://wa.me/6287753673821" target="_blank" rel="noopener noreferrer" class="btn btn-forest nav-cta">
+                    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                    <span data-i18n="contactNav">Hubungi saya</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero-section section-anchor">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6 order-2 order-lg-1">
+                        <p class="eyebrow"><span class="eyebrow-mark"></span> FULLSTACK DEVELOPER <span class="eyebrow-divider">/</span> INDONESIA</p>
+                        <h1>Yusuf Kamal<span class="name-period">.</span></h1>
+                        <h2 data-i18n="heroTitle" data-i18n-html="true">Membangun web yang <span>jelas, berguna, dan nyaman digunakan.</span></h2>
+                        <p class="hero-copy" data-i18n="heroCopy">Saya mengembangkan website dan aplikasi web dari antarmuka hingga sisi server. Saya suka merapikan ide menjadi produk digital yang terasa sederhana bagi penggunanya.</p>
+
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-forest btn-lg">
+                                <span data-i18n="heroProjects">Lihat proyek</span> <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://drive.google.com/file/d/1t7pppncBj1h5BIlJigYya_CrvtIIuQu7/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-outline-forest btn-lg">
+                                <i class="bi bi-file-earmark-arrow-down me-2" aria-hidden="true"></i> <span data-i18n="heroCv">Lihat CV</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-socials" aria-label="Tautan sosial" data-i18n-aria="ariaSocialLinks">
+                            <span data-i18n="socialConnect">Terhubung</span>
+                            <a href="https://github.com/kmlyusuf3-star/" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="https://www.linkedin.com/in/kamalyusuf3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="https://t.me/yusfenn" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+                            <a href="mailto:kmlyusuf3@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 order-1 order-lg-2">
+                        <div class="portrait-wrap">
+                            <div class="portrait-frame">
+                                <img src="assets/img/abot-me.png" alt="Yusuf Kamal" class="portrait-image">
+                            </div>
+                            <div class="portrait-caption">
+                                <span class="caption-line"></span>
+                                <span data-i18n="heroCaption">Web development, end to end.</span>
+                            </div>
+                            <span class="portrait-index">YK&nbsp; / &nbsp;01</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section section-anchor">
+            <div class="container">
+                <div class="about-panel">
+                    <div class="about-label"><span>01</span> <span data-i18n="aboutLabel">TENTANG SAYA</span></div>
+                    <div class="row g-4 align-items-end">
+                        <div class="col-lg-5">
+                            <h2 data-i18n="aboutHeading" data-i18n-html="true">Teknologi yang baik terasa <em>manusiawi.</em></h2>
+                        </div>
+                        <div class="col-lg-6 offset-lg-1">
+                            <p data-i18n="aboutCopy">Saya seorang Fullstack Developer yang menikmati proses membangun aplikasi web secara menyeluruh—mulai dari menyusun antarmuka, menghubungkan API, hingga mengelola data. Saya terbuka pada ide baru, nyaman bekerja kolaboratif, dan selalu berusaha memahami kebutuhan sebelum menentukan solusi.</p>
+                            <a href="#contact" class="text-link"><span data-i18n="aboutCta">Ceritakan ide Anda</span> <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="about-principles">
+                        <div><span>01</span><strong data-i18n="principleOneTitle">Rapi dan terukur</strong><small data-i18n="principleOneCopy">Struktur yang mudah dipahami dan dikembangkan.</small></div>
+                        <div><span>02</span><strong data-i18n="principleTwoTitle">Berangkat dari pengguna</strong><small data-i18n="principleTwoCopy">Alur yang jelas di berbagai ukuran layar.</small></div>
+                        <div><span>03</span><strong data-i18n="principleThreeTitle">Terus bertumbuh</strong><small data-i18n="principleThreeCopy">Terbuka pada masukan dan cara kerja baru.</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section-block section-anchor">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">02 <span class="eyebrow-divider">/</span> <span data-i18n="skillsKicker">TOOLKIT</span></p>
+                        <h2 data-i18n="skillsTitle">Teknologi yang saya gunakan</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="skillsIntro">Pilihan tools untuk membangun dan menghubungkan produk web.</p>
+                </div>
+
+                <div class="skill-groups">
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-window"></i></div>
+                        <div>
+                            <h3 data-i18n="skillFrontendTitle">Frontend</h3>
+                            <p data-i18n="skillFrontendCopy">Menyusun antarmuka yang responsif dan mudah digunakan.</p>
+                            <ul class="skill-tags">
+                                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React.js</li><li>Next.js</li><li>Vite</li><li>Tailwind CSS</li><li>shadcn/ui</li><li>Context API</li><li>Axios</li><li>Zod</li><li>React Hook Form</li><li>Framer Motion</li><li>Motion</li><li>GSAP</li><li>Lucide React</li><li>Bootstrap</li><li>PWA</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-braces"></i></div>
+                        <div>
+                            <h3 data-i18n="skillBackendTitle">Backend</h3>
+                            <p data-i18n="skillBackendCopy">Membangun logika aplikasi dan layanan web.</p>
+                            <ul class="skill-tags">
+                                <li>Node.js</li><li>Express.js</li><li>PHP</li><li>REST API</li><li>JWT</li><li>bcryptjs</li><li>Midtrans Snap</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-database"></i></div>
+                        <div>
+                            <h3 data-i18n="skillDataTitle">Database &amp; ORM</h3>
+                            <p data-i18n="skillDataCopy">Mengelola data dan interaksi aplikasi dengan database.</p>
+                            <ul class="skill-tags">
+                                <li>MySQL</li><li>PostgreSQL</li><li>Prisma ORM</li><li>Supabase</li><li>Room</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-git"></i></div>
+                        <div>
+                            <h3 data-i18n="skillWorkflowTitle">Workflow</h3>
+                            <p data-i18n="skillWorkflowCopy">Kolaborasi dan pengelolaan kode sehari-hari.</p>
+                            <ul class="skill-tags">
+                                <li>Git</li><li>GitHub</li><li>Figma</li>
+                            </ul>
+                        </div>
+                    </article>
+                    <article class="skill-group">
+                        <div class="skill-group-icon"><i class="bi bi-phone"></i></div>
+                        <div>
+                            <h3 data-i18n="skillMobileTitle">Mobile</h3>
+                            <p data-i18n="skillMobileCopy">Teknologi untuk membangun aplikasi Android.</p>
+                            <ul class="skill-tags">
+                                <li>Kotlin</li><li>Jetpack Compose</li><li>Material 3</li><li>Kotlin Coroutines</li><li>Flow</li><li>DataStore</li><li>Android Keystore</li><li>AES-GCM</li><li>KSP</li><li>Gradle</li>
+                            </ul>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section-block projects-section section-anchor">
+            <div class="container">
+                <div class="section-heading projects-heading">
+                    <div>
+                        <p class="eyebrow">03 <span class="eyebrow-divider">/</span> <span data-i18n="projectsKicker">PILIHAN KARYA</span></p>
+                        <h2 data-i18n="projectsTitle">Proyek yang pernah dikerjakan</h2>
+                    </div>
+                    <p class="section-intro" data-i18n="projectsIntro">Beberapa karya yang menunjukkan proses dan hal yang saya pelajari.</p>
+                </div>
+
+                <div class="project-filters" role="group" aria-label="Filter proyek" data-i18n-aria="filterLabel">
+                    <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true" data-i18n="filterAll">Semua</button>
+                    <button type="button" class="filter-button" data-filter="web-app" aria-pressed="false" data-i18n="filterWeb">Web App</button>
+                    <button type="button" class="filter-button" data-filter="pwa" aria-pressed="false" data-i18n="filterPwa">PWA</button>
+                    <button type="button" class="filter-button" data-filter="landing-page" aria-pressed="false" data-i18n="filterLanding">Landing Page</button>
+                    <button type="button" class="filter-button" data-filter="mobile-app" aria-pressed="false">Android</button>
+                    <span class="project-count" id="projectCount" aria-live="polite">10 proyek</span>
+                </div>
+
+                <div class="row g-4 project-grid">
+                    <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
+                        <article class="project-card">
+                            <div class="project-art art-serasi">
+                                <span class="art-index">01 — <span data-i18n="typeWeb">WEB APP</span></span>
+                                <span class="art-symbol" aria-hidden="true">S</span>
+                                <span class="art-title">SERASI</span>
+                                <span class="art-caption" data-i18n="serasiArtCaption">DIGITAL EXPERIENCE</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeWebApp">Web Application</div>
+                                <h3>SERASI</h3>
+                                <p data-i18n="cardSerasi">Aplikasi pencocok warna hijab dan outfit yang menganalisis palet foto OOTD, memberi rekomendasi padu padan, dan menyimpan hasilnya dalam lemari digital.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="serasi" data-title="Serasi" data-category="Fashion-tech · Web App" data-description="Aplikasi pencocok warna hijab dan outfit yang menganalisis palet foto OOTD, memberi rekomendasi padu padan, dan menyimpan hasilnya dalam Lemari OOTD." data-detail="Aplikasi web untuk analisis palet warna OOTD dan rekomendasi hijab." data-stack="React 19|TypeScript|Vite|Tailwind CSS 4|Node.js|Express|Supabase|Midtrans Snap|HTML Canvas" data-link="https://examp.url.com">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="pwa">
+                        <article class="project-card">
+                            <div class="project-art art-jajanbuah">
+                                <span class="art-index">02 — <span data-i18n="typePwaLong">PROGRESSIVE WEB APP</span></span>
+                                <span class="fruit-mark" aria-hidden="true"><i class="bi bi-apple"></i></span>
+                                <span class="art-title">JajanBuah</span>
+                                <span class="art-caption" data-i18n="jajanArtCaption">SEGAR • PRAKTIS • DIGITAL</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typePwaFull">Progressive Web App</div>
+                                <h3>PWA JajanBuah</h3>
+                                <p data-i18n="cardJajan">Pengalaman katalog buah yang dirancang ringan dan nyaman diakses dari perangkat mobile.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="jajanbuah" data-title="JajanBuah" data-category="Fruit Operations &amp; Fulfillment Management" data-description="Aplikasi operasional untuk mengelola pemesanan buah segar sampai pemenuhan pesanan." data-detail="PWA untuk operasional pesanan dan fulfillment buah segar." data-stack="React 19|TypeScript|Node.js|Express.js|SQLite" data-link="https://examp.url.com">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
+                        <article class="project-card">
+                            <div class="project-art art-portfolio">
+                                <img src="assets/img/personal-webporto.png" alt="Tampilan website portofolio" loading="lazy">
+                                <span class="photo-label">PERSONAL PORTFOLIO</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeWebApp">Web Application</div>
+                                <h3>Personal Portfolio</h3>
+                                <p data-i18n="cardPortfolio">Website portofolio untuk memperkenalkan profil, keahlian, dan proyek dalam satu tempat.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="personalPortfolio" data-title="Personal Portfolio" data-category="Web Application" data-description="Website portofolio untuk memperkenalkan profil, keahlian, dan proyek dalam satu tempat." data-detail="Dirancang responsif dengan navigasi yang ringkas dan informasi yang mudah dipindai." data-stack="HTML|CSS|JavaScript|Bootstrap" data-link="https://examp.url.com">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
+                        <article class="project-card">
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/kopiria-dashboard.jpg" alt="Tangkapan layar dashboard kasir Kopiria" data-i18n-alt="kopiriaImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="kopiriaArtCaption">CAFE POS DASHBOARD</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeKopiria">Cafe POS &amp; Operations</div>
+                                <h3>Kopiria</h3>
+                                <p data-i18n="cardKopiria">POS kafe untuk mengelola pesanan, pembayaran tunai dan QRIS, transaksi, laporan, serta pengaturan operasional.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="kopiria" data-title="Kopiria">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="mobile-app">
+                        <article class="project-card">
+                            <div class="project-art art-waarchive">
+                                <span class="art-index" data-i18n="waArtIndex">08 — ANDROID APP</span>
+                                <span class="project-art-icon" aria-hidden="true"><i class="bi bi-archive"></i></span>
+                                <span class="art-title">WA Archive</span>
+                                <span class="art-caption" data-i18n="waArtCaption">PRIVATE · ON-DEVICE ARCHIVE</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeWaArchive">Aplikasi Android</div>
+                                <h3>WA Notification Archive</h3>
+                                <p data-i18n="cardWaArchive">Mengarsipkan teks pesan WhatsApp yang tampil di notifikasi agar dapat dibaca kembali di perangkat.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="waArchive" data-title="WA Notification Archive">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
+                        <article class="project-card">
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/undangan-digital-home.png" alt="Tangkapan layar halaman pembuka Undangan Digital Mia dan Farid" data-i18n-alt="invitationImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="invitationArtCaption">WEDDING INVITATION · MIA &amp; FARID</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeInvitation">Wedding Web App</div>
+                                <h3>Undangan Digital</h3>
+                                <p data-i18n="cardInvitation">Undangan pernikahan responsif dengan nama tamu personal, detail acara, galeri, RSVP, dan ucapan.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="digitalInvitation" data-title="Undangan Digital">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-xl-4 project-item" data-category="web-app">
+                        <article class="project-card">
+                            <div class="project-art art-photo project-art-screenshot">
+                                <img src="assets/img/botems-motor-home.png" alt="Tangkapan layar halaman utama website Botems Motor" data-i18n-alt="botemsImageAlt" loading="lazy">
+                                <span class="photo-label" data-i18n="botemsArtCaption">BOTEMS MOTOR · HOMEPAGE</span>
+                            </div>
+                            <div class="project-content">
+                                <div class="project-type" data-i18n="typeBotems">Website Bengkel</div>
+                                <h3>Botems Motor</h3>
+                                <p data-i18n="cardBotems">Website bengkel motor dengan katalog servis, kalkulator upgrade, pelacakan work order, dan booking.</p>
+                                <button type="button" class="project-open" data-bs-toggle="modal" data-bs-target="#projectModal" data-project-id="botemsMotor" data-title="Botems Motor">
+                                    <span data-i18n="projectOpen">Lihat detail</span> <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+                <p class="empty-filter d-none" id="emptyFilter" data-i18n="emptyProjects">Tidak ada proyek pada kategori ini.</p>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section section-anchor">
+            <div class="container">
+                <div class="contact-panel">
+                    <div class="contact-copy">
+                        <p class="eyebrow">04 <span class="eyebrow-divider">/</span> <span data-i18n="contactKicker">KONTAK</span></p>
+                        <h2 data-i18n="contactTitle">Ada ide yang ingin diwujudkan?</h2>
+                        <p data-i18n="contactCopy">Saya terbuka untuk diskusi proyek, kolaborasi, atau sekadar bertukar pikiran seputar web development.</p>
+                        <a href="https://wa.me/6287753673821" target="_blank" rel="noopener noreferrer" class="contact-direct"><i class="bi bi-whatsapp"></i> <span data-i18n="contactDirect">Chat via WhatsApp</span> <i class="bi bi-arrow-up-right"></i></a>
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <label for="senderName" data-i18n="formName">Nama</label>
+                        <input type="text" id="senderName" name="name" class="form-control" placeholder="Nama Anda" data-i18n-placeholder="formNamePlaceholder" autocomplete="name" required>
+                        <label for="senderEmail" data-i18n="formEmail">Email</label>
+                        <input type="email" id="senderEmail" name="email" class="form-control" placeholder="nama@email.com" data-i18n-placeholder="formEmailPlaceholder" autocomplete="email" required>
+                        <label for="senderMessage" data-i18n="formMessage">Pesan</label>
+                        <textarea id="senderMessage" name="message" class="form-control" rows="3" placeholder="Ceritakan sedikit tentang kebutuhan Anda..." data-i18n-placeholder="formMessagePlaceholder" required></textarea>
+                        <button type="submit" class="btn btn-forest w-100"><span data-i18n="formSubmit">Kirim melalui WhatsApp</span> <i class="bi bi-arrow-up-right ms-2"></i></button>
+                        <small data-i18n="formNote">Pesan akan dibuka di WhatsApp untuk Anda kirim.</small>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="#home" class="footer-brand">YK<span>.</span></a>
+            <p data-i18n="footerMotto">Merancang dan membangun web dengan tujuan yang jelas.</p>
+            <span>© <span id="currentYear">2026</span> Yusuf Kamal</span>
+        </div>
+    </footer>
+
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable" id="projectModalDialog">
+            <div class="modal-content project-modal">
+                <div class="modal-header">
+                    <div>
+                        <p class="eyebrow mb-2" id="projectModalCategory">PROJECT DETAILS</p>
+                        <h2 class="modal-title" id="projectModalTitle">Nama Proyek</h2>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup" data-i18n-aria="modalClose"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="project-modal-gallery d-none" id="projectModalGallery" aria-label="Cuplikan antarmuka proyek" data-i18n-aria="ariaProjectImages"></div>
+                    <p id="projectModalDescription" class="modal-lead"></p>
+                    <div id="projectModalDetail" class="modal-detail"></div>
+                    <section id="projectModalFeaturesSection" class="modal-features d-none">
+                        <h3 data-i18n="modalFeatures">Fitur utama</h3>
+                        <ul id="projectModalFeatures"></ul>
+                    </section>
+                    <section class="modal-tech-section">
+                        <h3 data-i18n="modalTechnology">Teknologi</h3>
+                        <div id="projectModalStack" class="skill-tags modal-tags"></div>
+                    </section>
+                    <div class="modal-footer-actions">
+                        <a href="#" id="projectModalLink" class="btn btn-forest modal-demo d-none" target="_blank" rel="noopener noreferrer"><span data-i18n="modalDemo">Buka demo</span> <i class="bi bi-arrow-up-right ms-2"></i></a>
+                        <button type="button" id="projectModalNoDemo" class="btn btn-outline-forest modal-demo d-none" disabled data-i18n="modalNoDemo">Demo belum tersedia</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/i18n-data.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+        document.getElementById("portfolioModeSwitch")?.addEventListener("click", () => {
+            if (window.parent !== window) {
+                window.parent.postMessage({ type: "yk-portfolio-switch", view: "designer" }, window.location.origin);
+                return;
+            }
+            try { localStorage.setItem("portfolio_view", "designer"); } catch { /* Keep navigation available. */ }
+            window.location.href = "/";
+        });
+
+        const isImageSurface = (target) => target instanceof Element && Boolean(target.closest("img, .project-art, .portrait-frame, .project-modal-gallery"));
+        document.querySelectorAll("img").forEach((image) => { image.draggable = false; });
+        document.addEventListener("contextmenu", (event) => {
+            if (isImageSurface(event.target)) event.preventDefault();
+        });
+        document.addEventListener("dragstart", (event) => {
+            if (isImageSurface(event.target)) event.preventDefault();
+        });
+    </script>
+</body>
+</html>
